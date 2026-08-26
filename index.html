@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ayan Gift Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🎀 Ayan Gift Store</h1>
+    <p>Cute Gifts • Affordable Prices • Made With Love 💕</p>
+
+    <button onclick="showCart()">
+        🛒 Cart (<span id="cartCount">0</span>)
+    </button>
+</header>
+
+<section class="hero">
+    <h2>🎁 Gift Hampers</h2>
+    <p>Perfect gifts for someone special</p>
+</section>
+
+<section class="products">
+
+    <!-- ₹99 -->
+    <div class="product">
+        <div class="product-image">🎀</div>
+
+        <h2>₹99 Mini Hamper</h2>
+
+        <p>
+            Claw Clips<br>
+            Studs<br>
+            Scrunchies<br>
+            Thank You Card
+        </p>
+
+        <button onclick="addToCart('₹99 Mini Hamper', 99)">
+            Add to Cart
+        </button>
+    </div>
+
+
+    <!-- ₹199 -->
+    <div class="product">
+        <div class="product-image">💝</div>
+
+        <h2>₹199 Cute Hamper</h2>
+
+        <p>
+            Scrunchies<br>
+            Claw Clip<br>
+            Lip Balm<br>
+            Keychain<br>
+            Pair of Earrings<br>
+            Thank You Card
+        </p>
+
+        <button onclick="addToCart('₹199 Cute Hamper', 199)">
+            Add to Cart
+        </button>
+    </div>
+
+
+    <!-- ₹299 -->
+    <div class="product">
+        <div class="product-image">🌸</div>
+
+        <h2>₹299 Premium Hamper</h2>
+
+        <p>
+            Scrunchies<br>
+            Claw Clip<br>
+            Lip Balm<br>
+            Keychain<br>
+            Pair of Studs<br>
+            Bracelet<br>
+            Bow Hair Tie<br>
+            Artificial Flowers<br>
+            Thank You Card
+        </p>
+
+        <button onclick="addToCart('₹299 Premium Hamper', 299)">
+            Add to Cart
+        </button>
+    </div>
+
+
+    <!-- ₹399 -->
+    <div class="product">
+        <div class="product-image">✨</div>
+
+        <h2>₹399 Luxury Hamper</h2>
+
+        <p>
+            Claw Clips<br>
+            Scrunchies<br>
+            Lip Balm<br>
+            Keychain<br>
+            Pair of Studs<br>
+            Bracelet<br>
+            Bow Hair Tie<br>
+            Mini Mirror<br>
+            Scented Candle<br>
+            Artificial Flower<br>
+            Thank You Card
+        </p>
+
+        <button onclick="addToCart('₹399 Luxury Hamper', 399)">
+            Add to Cart
+        </button>
+    </div>
+
+</section>
+
+
+<!-- CART -->
+
+<section id="cart" class="cart">
+
+    <h2>🛒 Your Cart</h2>
+
+    <div id="cartItems">
+        Your cart is empty.
+    </div>
+
+    <h2>
+        Total: ₹<span id="total">0</span>
+    </h2>
+
+    <h3>Delivery Details</h3>
+
+    <input
+        type="text"
+        id="name"
+        placeholder="Your Name"
+    >
+
+    <input
+        type="tel"
+        id="phone"
+        placeholder="Phone Number"
+    >
+
+    <textarea
+        id="address"
+        placeholder="Full Delivery Address"
+    ></textarea>
+
+    <button onclick="orderWhatsApp()">
+        📱 Order on WhatsApp
+    </button>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
