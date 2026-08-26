@@ -5,37 +5,40 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #fff5fa;
-    color: #333;
+    background: #f7f2ff;
+    color: #332b3d;
 }
 
 header {
     text-align: center;
     padding: 30px 15px;
-    background: #e6e6fa;
+    background: #d8c4f2;
 }
 
 header h1 {
     font-size: 32px;
     margin: 0 0 10px;
+    color: #4b3869;
+    letter-spacing: 1px;
 }
 
 header p {
     font-size: 16px;
+    color: #5e4a78;
 }
 
 button {
     border: none;
     padding: 13px 22px;
     border-radius: 30px;
-    background: #ff4f91;
+    background: #8e6bb8;
     color: white;
     font-size: 15px;
     cursor: pointer;
 }
 
 button:hover {
-    opacity: 0.85;
+    background: #75539d;
 }
 
 .hero {
@@ -45,38 +48,29 @@ button:hover {
 
 .hero h2 {
     font-size: 30px;
-    color: #e83e7c;
+    color: #76549d;
 }
 
 .products {
     display: grid;
     grid-template-columns:
         repeat(auto-fit, minmax(250px, 1fr));
-
     gap: 22px;
-
     padding: 20px;
-
     max-width: 1200px;
-
     margin: auto;
 }
 
 .product {
     background: white;
-
     border-radius: 22px;
-
     padding: 25px;
-
     text-align: center;
-
-    box-shadow:
-        0 5px 20px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 5px 20px rgba(100, 70, 130, 0.12);
 }
 
 .product h2 {
-    color: #e83e7c;
+    color: #76549d;
 }
 
 .product p {
@@ -85,47 +79,32 @@ button:hover {
 
 .product-image {
     font-size: 70px;
-
-    background: #fff0f6;
-
+    background: #eee3fa;
     border-radius: 20px;
-
     padding: 20px;
-
     margin-bottom: 15px;
 }
 
 .cart {
     max-width: 550px;
-
     margin: 50px auto;
-
     background: white;
-
     padding: 30px;
-
     border-radius: 22px;
-
-    box-shadow:
-        0 5px 20px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 5px 20px rgba(100, 70, 130, 0.12);
 }
 
 .cart h2 {
-    color: #e83e7c;
+    color: #76549d;
 }
 
 .cart input,
 .cart textarea {
     width: 100%;
-
     padding: 13px;
-
     margin: 8px 0;
-
-    border: 1px solid #ddd;
-
+    border: 1px solid #d8c4f2;
     border-radius: 12px;
-
     font-size: 15px;
 }
 
@@ -134,7 +113,6 @@ button:hover {
 }
 
 @media (max-width: 600px) {
-
     header h1 {
         font-size: 26px;
     }
