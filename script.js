@@ -158,7 +158,7 @@ function orderWhatsApp() {
     */
 
     const myNumber =
-        "919769930410";
+    "9769930410";
 
 
     window.open(
