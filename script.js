@@ -108,8 +108,8 @@ function orderWhatsApp() {
     }
 
 
-    let message =
-        "🎀 NEW ORDER - AYAN GIFT STORE%0A%0A";
+       let message =
+    "🎀 NEW ORDER - DAINTY DARLING%0A%0A";
 
     message +=
         "Name: " + name + "%0A";
