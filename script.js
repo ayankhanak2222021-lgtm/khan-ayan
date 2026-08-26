@@ -147,14 +147,14 @@ function orderWhatsApp() {
 
     /*
       IMPORTANT:
-      Replace 919XXXXXXXXX
+      Replace 919769930410
       with your WhatsApp number.
 
       Example:
-      Indian number 9876543210
+      Indian number 919769930410
       becomes:
 
-      919876543210
+      919769930410
     */
 
     const myNumber =
